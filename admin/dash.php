@@ -33,6 +33,7 @@ include_once '../includes/header.php';
     
     /* Responsividade para tabelas do admin */
     .table-responsive { overflow-x: auto; width: 100%; }
+    
 </style>
 
 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
